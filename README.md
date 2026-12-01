@@ -56,4 +56,15 @@ import { ensureInput } from '#lib/aoc.ts';
 
 <!-- days:start -->
 
+### 🏚️ [Day 1: Dusty Shed](https://adventofcode.com/2026/day/1)
+
+```zsh
+pnpm solve 1
+```
+
+| Puzzle | Time |
+|---|---|
+| 1 | 1.27 ms |
+| 2 | 0.69 ms |
+
 <!-- days:end -->
