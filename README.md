@@ -4,7 +4,6 @@
 ![](https://img.shields.io/badge/days%20completed-1-red)
 ![](https://img.shields.io/badge/stars%20⭐-2-yellow)
 
-
 ## 🕹️ Commands
 
 | Command                             | What it does                                      |
@@ -48,8 +47,8 @@ src/days/03/part1/answer.txt      optional: real answer once AoC accepted it (gi
 Shared code is imported through aliases (`package.json` → `imports`), not relative paths:
 
 ```ts
-import { lines, grid } from '#utils';
 import { ensureInput } from '#lib/aoc.ts';
+import { lines, grid } from '#utils';
 ```
 
 ## 🌋 Challenges
@@ -62,9 +61,20 @@ import { ensureInput } from '#lib/aoc.ts';
 pnpm solve 1
 ```
 
-| Puzzle | Time |
-|---|---|
-| 1 | 1.27 ms |
-| 2 | 0.69 ms |
+| Puzzle | Time    |
+| ------ | ------- |
+| 1      | 0.25 ms |
+| 2      | 0.25 ms |
+
+### 🤖 [Day 2: Fulminating Farmland](https://adventofcode.com/2026/day/2)
+
+```zsh
+pnpm solve 2
+```
+
+| Puzzle | Time    |
+| ------ | ------- |
+| 1      | 0.08 ms |
+| 2      | 0.21 ms |
 
 <!-- days:end -->
