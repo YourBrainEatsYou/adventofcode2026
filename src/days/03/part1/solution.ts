@@ -1,9 +1,4 @@
-import { isTree, parse } from '../shared.ts';
-
-// x -
-// y |
-
-type Point = [number, number];
+import { hasTreeAtPoints, parse, type Point } from '../shared.ts';
 
 function pointsToCheck([x, y]: Point, size: number = 1): Point[] {
   return [
@@ -12,19 +7,6 @@ function pointsToCheck([x, y]: Point, size: number = 1): Point[] {
     [x + size, y + size],
     [x + size, y],
   ];
-}
-
-function getMapTerrain(map: string[][], [x, y]: Point) {
-  if (!map[y] || !map[y][x]) {
-    console.log(map);
-    throw new Error(`${x}|${y} is out of bounds`);
-  }
-
-  return map[y][x];
-}
-
-function hasTreeAtPoints(points: Point[], map: string[][]) {
-  return points.every((point) => isTree(getMapTerrain(map, point)));
 }
 
 function inBounds({

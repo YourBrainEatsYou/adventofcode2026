@@ -47,8 +47,8 @@ src/days/03/part1/answer.txt      optional: real answer once AoC accepted it (gi
 Shared code is imported through aliases (`package.json` → `imports`), not relative paths:
 
 ```ts
-import { ensureInput } from "#lib/aoc.ts";
-import { lines, grid } from "#utils";
+import { ensureInput } from '#lib/aoc.ts';
+import { lines, grid } from '#utils';
 ```
 
 ## 🌋 Challenges
@@ -63,8 +63,8 @@ pnpm solve 1
 
 | Puzzle | Time    |
 | ------ | ------- |
-| 1      | 0.25 ms |
-| 2      | 0.24 ms |
+| 1      | 0.24 ms |
+| 2      | 0.23 ms |
 
 ### 🤖 [Day 2: Fulminating Farmland](https://adventofcode.com/2026/day/2)
 
@@ -75,7 +75,7 @@ pnpm solve 2
 | Puzzle | Time    |
 | ------ | ------- |
 | 1      | 0.07 ms |
-| 2      | 0.21 ms |
+| 2      | 0.20 ms |
 
 ### 🌲 [Day 3: Foggy Forest](https://adventofcode.com/2026/day/3)
 
@@ -85,7 +85,7 @@ pnpm solve 3
 
 | Puzzle | Time    |
 | ------ | ------- |
-| 1      | 28.9 ms |
-| 2      | –       |
+| 1      | 27.8 ms |
+| 2      | 20.37 s |
 
 <!-- days:end -->
