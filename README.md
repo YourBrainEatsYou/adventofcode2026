@@ -63,8 +63,8 @@ pnpm solve 1
 
 | Puzzle | Time    |
 | ------ | ------- |
-| 1      | 0.24 ms |
-| 2      | 0.23 ms |
+| 1      | 0.25 ms |
+| 2      | 0.25 ms |
 
 ### 🤖 [Day 2: Fulminating Farmland](https://adventofcode.com/2026/day/2)
 
@@ -74,8 +74,8 @@ pnpm solve 2
 
 | Puzzle | Time    |
 | ------ | ------- |
-| 1      | 0.07 ms |
-| 2      | 0.20 ms |
+| 1      | 0.08 ms |
+| 2      | 0.21 ms |
 
 ### 🌲 [Day 3: Foggy Forest](https://adventofcode.com/2026/day/3)
 
@@ -85,7 +85,18 @@ pnpm solve 3
 
 | Puzzle | Time    |
 | ------ | ------- |
-| 1      | 27.8 ms |
+| 1      | 27.7 ms |
 | 2      | 20.37 s |
+
+### [Day 4: Perilous Pier](https://adventofcode.com/2026/day/4)
+
+```zsh
+pnpm solve 4
+```
+
+| Puzzle | Time    |
+| ------ | ------- |
+| 1      | 0.84 ms |
+| 2      | 7.38 ms |
 
 <!-- days:end -->
