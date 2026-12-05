@@ -12,11 +12,11 @@ import {
   pad,
   partDir,
   readTimings,
+  selectionFromEnv,
 } from '#lib/paths.ts';
 import { inputTimeoutMs } from '#lib/slow.ts';
 
-const dayFilter = process.env.AOC_DAY ? Number(process.env.AOC_DAY) : undefined;
-const partFilter = process.env.AOC_PART ? Number(process.env.AOC_PART) : undefined;
+const { day: dayFilter, part: partFilter } = selectionFromEnv();
 
 const readTrim = (file: string) => (existsSync(file) ? readFileSync(file, 'utf8').trim() : '');
 const load = async (day: number, part: number) =>

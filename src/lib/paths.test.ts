@@ -4,7 +4,13 @@ import { join } from 'node:path';
 
 import { expect, it } from 'vitest';
 
-import { listExamples, nextExampleName, testGlobs } from '#lib/paths.ts';
+import {
+  listExamples,
+  nextExampleName,
+  selectionEnv,
+  selectionFromEnv,
+  testGlobs,
+} from '#lib/paths.ts';
 
 /** A Day folder with the given files (paths relative to it, e.g. `part1/example.txt`). */
 function dayDirWith(files: Record<string, string>): string {
@@ -109,4 +115,18 @@ it("scopes a Puzzle to its Examples, the Day's unit tests and its own, not the o
     'src/days/05/*.test.ts',
     'src/days/05/part1/**/*.test.ts',
   ]);
+});
+
+it('hands a Day and Puzzle selection to vitest through the environment and reads it back', () => {
+  expect(selectionEnv({ day: 5, part: 2 })).toEqual({ AOC_DAY: '5', AOC_PART: '2' });
+  expect(selectionFromEnv({ AOC_DAY: '5', AOC_PART: '2' })).toEqual({ day: 5, part: 2 });
+});
+
+it('selects everything when the environment names no Day', () => {
+  expect(selectionEnv({})).toEqual({});
+  expect(selectionFromEnv({})).toEqual({ day: undefined, part: undefined });
+});
+
+it('rejects an invalid Day in the environment', () => {
+  expect(() => selectionFromEnv({ AOC_DAY: '26' })).toThrow('Invalid day');
 });

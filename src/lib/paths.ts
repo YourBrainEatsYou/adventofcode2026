@@ -1,5 +1,5 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
-import { dirname, resolve } from 'node:path';
+import { dirname, relative, resolve } from 'node:path';
 
 export type Part = 1 | 2;
 
@@ -33,7 +33,7 @@ export function listParts(day: number): Part[] {
 }
 
 /** Parses the optional [day] [part] positional arguments. */
-export function parseSelection(positionals: string[]): { day?: number; part?: Part } {
+export function parseSelection(positionals: string[]): Selection {
   const [dayArg, partArg] = positionals;
   const day = dayArg === undefined ? undefined : Number(dayArg);
   const part = partArg === undefined ? undefined : Number(partArg);
@@ -45,6 +45,18 @@ export function parseSelection(positionals: string[]): { day?: number; part?: Pa
   }
   return { day, part };
 }
+
+export type Selection = { day?: number; part?: Part };
+
+/** Environment through which `pnpm test` hands the selected Day and Puzzle to vitest. */
+export const selectionEnv = ({ day, part }: Selection): Record<string, string> => ({
+  ...(day ? { AOC_DAY: String(day) } : {}),
+  ...(part ? { AOC_PART: String(part) } : {}),
+});
+
+/** Reads back what `selectionEnv` wrote; an unset Day selects everything. */
+export const selectionFromEnv = (env: NodeJS.ProcessEnv = process.env): Selection =>
+  parseSelection([env.AOC_DAY, env.AOC_PART].filter((a): a is string => !!a));
 
 /**
  * An Example of a Puzzle: its input file and the expected answer ('' if not known yet).
@@ -101,7 +113,7 @@ export function nextExampleName(dirs: string[]): string {
  */
 export function testGlobs(day?: number, part?: Part): string[] {
   if (!day) return ['src/**/*.test.ts'];
-  const dir = `src/days/${pad(day)}`;
+  const dir = relative(ROOT, dayDir(day));
   const unitTests = part
     ? [`${dir}/*.test.ts`, `${dir}/part${part}/**/*.test.ts`]
     : [`${dir}/**/*.test.ts`];
