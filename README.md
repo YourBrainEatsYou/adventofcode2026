@@ -121,4 +121,15 @@ pnpm solve 6
 | 1      | 13.9 ms |
 | 2      | 61.8 ms |
 
+### [Day 7: Lava Flows](https://adventofcode.com/2026/day/7)
+
+```zsh
+pnpm solve 7
+```
+
+| Puzzle | Time    |
+| ------ | ------- |
+| 1      | 0.25 ms |
+| 2      | 0.03 ms |
+
 <!-- days:end -->
