@@ -1,7 +1,5 @@
-import { parse } from '../shared.ts';
+import { solveFor } from '../shared.ts';
 
-export default function solve(input: string): string | number {
-  const data = parse(input);
-
-  return data.length;
+export default async function solve(inputData: string) {
+  return solveFor('X', inputData).join(',');
 }

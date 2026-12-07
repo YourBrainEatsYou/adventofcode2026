@@ -1,4 +1,4 @@
-import { parse } from '../shared.ts';
+import { lines } from '#utils';
 
 function extractCoordinate(input: string): [number, number] {
   const matches = input.match(/((?:-|\+)?\d+)/gm);
@@ -21,7 +21,7 @@ function between(point1: [number, number], point2: [number, number]): [number, n
 export default function solve(inputData: string): string | number {
   const locations = new Map<string, string>();
 
-  const data = parse(inputData);
+  const data = lines(inputData);
 
   data.forEach((line) => {
     const loc = line.match(/^(\w)+/gm);
