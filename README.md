@@ -63,7 +63,7 @@ pnpm solve 1
 
 | Puzzle | Time    |
 | ------ | ------- |
-| 1      | 0.24 ms |
+| 1      | 0.25 ms |
 | 2      | 0.24 ms |
 
 ### 🤖 [Day 2: Fulminating Farmland](https://adventofcode.com/2026/day/2)
@@ -74,7 +74,7 @@ pnpm solve 2
 
 | Puzzle | Time    |
 | ------ | ------- |
-| 1      | 0.07 ms |
+| 1      | 0.08 ms |
 | 2      | 0.21 ms |
 
 ### 🌲 [Day 3: Foggy Forest](https://adventofcode.com/2026/day/3)
@@ -85,7 +85,7 @@ pnpm solve 3
 
 | Puzzle | Time    |
 | ------ | ------- |
-| 1      | 27.5 ms |
+| 1      | 27.9 ms |
 | 2      | 20.37 s |
 
 ### 🖨️ [Day 4: Perilous Pier](https://adventofcode.com/2026/day/4)
@@ -96,8 +96,8 @@ pnpm solve 4
 
 | Puzzle | Time    |
 | ------ | ------- |
-| 1      | 0.83 ms |
-| 2      | 11.5 ms |
+| 1      | 0.88 ms |
+| 2      | 20.0 ms |
 
 ### 🎶 [Day 5: Rhythmic Factory](https://adventofcode.com/2026/day/5)
 
@@ -107,8 +107,8 @@ pnpm solve 5
 
 | Puzzle | Time    |
 | ------ | ------- |
-| 1      | 0.17 ms |
-| 2      | 6.51 ms |
+| 1      | 0.18 ms |
+| 2      | 6.78 ms |
 
 ### 💡 [Day 6: Obscured Airfield](https://adventofcode.com/2026/day/6)
 
@@ -118,8 +118,8 @@ pnpm solve 6
 
 | Puzzle | Time    |
 | ------ | ------- |
-| 1      | 14.1 ms |
-| 2      | 60.4 ms |
+| 1      | 14.2 ms |
+| 2      | 62.5 ms |
 
 ### 🗺️ [Day 7: Lava Flows](https://adventofcode.com/2026/day/7)
 
@@ -129,8 +129,8 @@ pnpm solve 7
 
 | Puzzle | Time     |
 | ------ | -------- |
-| 1      | 0.24 ms  |
-| 2      | 269.0 ms |
+| 1      | 0.25 ms  |
+| 2      | 280.1 ms |
 
 ### 🔑 [Day 8: Word Pass](https://adventofcode.com/2026/day/8)
 
@@ -141,6 +141,6 @@ pnpm solve 8
 | Puzzle | Time    |
 | ------ | ------- |
 | 1      | 0.02 ms |
-| 2      | 0.00 ms |
+| 2      | 0.44 ms |
 
 <!-- days:end -->
