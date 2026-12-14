@@ -143,4 +143,15 @@ pnpm solve 8
 | 1      | 0.02 ms |
 | 2      | 0.44 ms |
 
+### [Day 9: Peaceful Parlor](https://adventofcode.com/2026/day/9)
+
+```zsh
+pnpm solve 9
+```
+
+| Puzzle | Time     |
+| ------ | -------- |
+| 1      | 343.2 ms |
+| 2      | -        |
+
 <!-- days:end -->
